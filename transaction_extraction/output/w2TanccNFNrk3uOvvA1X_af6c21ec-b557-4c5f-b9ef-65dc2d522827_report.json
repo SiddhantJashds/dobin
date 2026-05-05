@@ -1,0 +1,23 @@
+{
+  "validation": [
+    {
+      "period": "2025-05-01 to 2025-05-31",
+      "transactions_in_period": 100,
+      "opening_balance": 225.83,
+      "closing_balance_reported": 15.0,
+      "closing_balance_computed": 15.0,
+      "total_debits": 81669.4,
+      "total_credits": 81458.57,
+      "matches": true
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "large_one_off",
+      "merchant": "Iras Gst",
+      "amount": 25393.41,
+      "threshold": 16333.88,
+      "date": "2025-05-15"
+    }
+  ]
+}

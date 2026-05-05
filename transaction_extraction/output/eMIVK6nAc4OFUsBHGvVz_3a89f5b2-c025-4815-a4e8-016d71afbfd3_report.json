@@ -1,0 +1,129 @@
+{
+  "validation": [
+    {
+      "period": "2024-09-01 to 2024-09-30",
+      "transactions_in_period": 3,
+      "opening_balance": 965.0,
+      "closing_balance_reported": 964.5,
+      "closing_balance_computed": 964.5,
+      "total_debits": 73680.14,
+      "total_credits": 73679.64,
+      "matches": true
+    },
+    {
+      "period": "2024-10-01 to 2024-10-31",
+      "transactions_in_period": 16,
+      "opening_balance": 964.5,
+      "closing_balance_reported": 564.0,
+      "closing_balance_computed": 564.0,
+      "total_debits": 185307.51,
+      "total_credits": 184907.01,
+      "matches": true
+    },
+    {
+      "period": "2024-11-01 to 2024-11-30",
+      "transactions_in_period": 5,
+      "opening_balance": 564.0,
+      "closing_balance_reported": 34868.98,
+      "closing_balance_computed": 34868.98,
+      "total_debits": 98064.53,
+      "total_credits": 132369.51,
+      "matches": true
+    },
+    {
+      "period": "2024-12-01 to 2024-12-31",
+      "transactions_in_period": 9,
+      "opening_balance": 34868.98,
+      "closing_balance_reported": 563.5,
+      "closing_balance_computed": 563.5,
+      "total_debits": 191671.46,
+      "total_credits": 157365.98,
+      "matches": true
+    },
+    {
+      "period": "2025-01-01 to 2025-01-31",
+      "transactions_in_period": 6,
+      "opening_balance": 563.5,
+      "closing_balance_reported": 513.5,
+      "closing_balance_computed": 513.5,
+      "total_debits": 1489.3,
+      "total_credits": 1439.3,
+      "matches": true
+    },
+    {
+      "period": "2025-02-01 to 2025-02-28",
+      "transactions_in_period": 5,
+      "opening_balance": 513.5,
+      "closing_balance_reported": 499.5,
+      "closing_balance_computed": 499.5,
+      "total_debits": 104323.05,
+      "total_credits": 104309.05,
+      "matches": true
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "large_one_off",
+      "merchant": "3sful.Lrtn-Pwrhb",
+      "amount": 73679.64,
+      "threshold": 21817.87,
+      "date": "2024-09-05"
+    },
+    {
+      "type": "large_one_off",
+      "merchant": "3s-Fhg-Pwrhb",
+      "amount": 38114.03,
+      "threshold": 21817.87,
+      "date": "2024-10-02"
+    },
+    {
+      "type": "large_one_off",
+      "merchant": "Fhg-Pwrhb",
+      "amount": 55481.0,
+      "threshold": 21817.87,
+      "date": "2024-10-04"
+    },
+    {
+      "type": "large_one_off",
+      "merchant": "3sp Fullert 2pym",
+      "amount": 91311.48,
+      "threshold": 21817.87,
+      "date": "2024-10-30"
+    },
+    {
+      "type": "large_one_off",
+      "merchant": "Pwrhb-3s Fullert",
+      "amount": 98064.03,
+      "threshold": 21817.87,
+      "date": "2024-11-06"
+    },
+    {
+      "type": "large_one_off",
+      "merchant": "3s Fullert-Pwrhb",
+      "amount": 34304.48,
+      "threshold": 21817.87,
+      "date": "2024-12-02"
+    },
+    {
+      "type": "large_one_off",
+      "merchant": "3s Fhg-Pwrhb",
+      "amount": 101884.48,
+      "threshold": 21817.87,
+      "date": "2024-12-31"
+    },
+    {
+      "type": "large_one_off",
+      "merchant": "3s Fhg-Pwrhb",
+      "amount": 55481.0,
+      "threshold": 21817.87,
+      "date": "2024-12-31"
+    },
+    {
+      "type": "large_one_off",
+      "merchant": "3s-Fhg-Pwrhb",
+      "amount": 104307.55,
+      "threshold": 21817.87,
+      "date": "2025-02-05"
+    }
+  ]
+}

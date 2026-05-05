@@ -1,0 +1,45 @@
+Transaction Date,Description,Merchant,Transaction Category,Debit (-),Credit (+),Running Balance,Fixed Cost
+2024-09-04,Inward CR - GIRO IVPT Invoice Payment FULLERTON HEALTHCARE 00001,Fullerton Healthcare,Income,,73679.64,74644.64,False
+2024-09-05,Funds Trf - FAST GEBFT24090347451318 3SFUL.LRTN-PWRHB OTHR 3SFULLRTN-PWRHB,3sful.Lrtn-Pwrhb,Financial,73679.64,,965.0,False
+2024-09-05,SVC Chg GEBFT24090347451318 3SFULLRTN-PWRHB OTHR 3SFULLRTN-PWRHB,3sfullrtn Pwrhb,Financial,0.5,,964.5,False
+2024-10-01,Inward CR - GIRO SUPP SupplierPymt FHG (SG) 00001880-4,Supp Supplierpymt Fhg,Income,,10464.0,11428.5,False
+2024-10-01,Inward CR - GIRO SUPP SupplierPymt FHG (SG) 00001880-6,Supp Supplierpymt Fhg,Income,,248.52,11677.02,False
+2024-10-01,Inward CR - GIRO SUPP SupplierPymt FHG (SG) 00001880-5,Supp Supplierpymt Fhg,Income,,327.0,12004.02,False
+2024-10-01,Inward CR - GIRO SUPP SupplierPymt FHG (SG) 00001880-3,Supp Supplierpymt Fhg,Income,,22153.16,34157.18,False
+2024-10-01,Inward CR - GIRO SUPP SupplierPymt FHG (SG) 00001880-2,Supp Supplierpymt Fhg,Income,,2632.35,36789.53,False
+2024-10-01,Inward CR - GIRO SUPP SupplierPymt FHG (SG) 00001880-1,Supp Supplierpymt Fhg,Income,,2289.0,39078.53,False
+2024-10-02,Funds Trf - FAST GEBFT24100355504742 3s-fhg-pwrhb OTHR 3s-fhg-pwrhb,3s-Fhg-Pwrhb,Financial,38114.03,,964.5,False
+2024-10-02,SVC Chg GEBFT24100355504742 3s-fhg-pwrhb OTHR 3s-fhg-pwrhb,3s-Fhg-Pwrhb,Financial,0.5,,964.0,False
+2024-10-03,Inward CR - GIRO IVPT Invoice Payment FULLERTON HEALTHCARE 00001,Fullerton Healthcare,Income,,55481.0,56445.0,False
+2024-10-04,Funds Trf - FAST GEBFT24100356223084 FHG-PWRHB OTHR FHG-PWRHB,Fhg-Pwrhb,Financial,55481.0,,964.0,False
+2024-10-04,SVC Chg GEBFT24100356223084 FHG-PWRHB OTHR FHG-PWRHB,Fhg-Pwrhb,Financial,0.5,,963.5,False
+2024-10-05,Misc Credit PMRBUNDFR/0924 PMRSG30092024050996 FAST Transaction Rebate,Fast Transaction Rebate,Financial,,0.5,964.0,False
+2024-10-11,Payment to IRAS GST-IRAS,Iras,Financial,400.0,,564.0,False
+2024-10-29,Inward CR - GIRO SUPP SupplierPymt FHG (SG) 00001890-8,Supp Supplierpymt Fhg,Income,,662.72,1226.72,False
+2024-10-29,Inward CR - GIRO IVPT Invoice Payment FULLERTON HEALTHCARE 00001,Fullerton Healthcare,Income,,90648.76,91875.48,False
+2024-10-30,Funds Transfer-IB FT24100363846869 3sp fullert 2pym,3sp Fullert 2pym,Financial,91311.48,,564.0,False
+2024-11-05,Inward CR - GIRO IVPT Invoice Payment FULLERTON HEALTHCARE 00001,Fullerton Healthcare,Income,,98064.03,98628.03,False
+2024-11-06,Funds Trf - FAST GEBFT24110365984662 PWRHB-3S FULLERT OTHR PWRHB-3S FULLERTON,Pwrhb-3s Fullert,Financial,98064.03,,564.0,False
+2024-11-06,SVC Chg GEBFT24110365984662 PWRHB-3S FULLERT OTHR PWRHB-3S FULLERTON,Pwrhb-3s Fullert,Financial,0.5,,563.5,False
+2024-11-06,Misc Credit PMRBUNDFR/1024 PMRSG31102024052521 FAST Transaction Rebate,Fast Transaction Rebate,Financial,,1.0,564.5,False
+2024-11-29,Inward CR - GIRO IVPT Invoice Payment FULLERTON HEALTHCARE 00001,Fullerton Healthcare,Income,,34304.48,34868.98,False
+2024-12-02,Funds Trf - FAST GEBFT24120374024452 3s fullert-pwrhb OTHR 3s fullert-pwrhb,3s Fullert-Pwrhb,Financial,34304.48,,564.5,False
+2024-12-02,SVC Chg GEBFT24120374024452 3s fullert-pwrhb OTHR 3s fullert-pwrhb,3s Fullert-Pwrhb,Financial,0.5,,564.0,False
+2024-12-06,Misc Credit PMRBUNDFR/1124 PMRSG30112024052157 FAST Transaction Rebate,Fast Transaction Rebate,Financial,,0.5,564.5,False
+2024-12-30,Inward CR - GIRO IVPT Invoice Payment FULLERTON HEALTHCARE 00001,Fullerton Healthcare,Income,,101884.48,102448.98,False
+2024-12-30,Inward CR - GIRO IVPT Invoice Payment FULLERTON HEALTHCARE 00001,Fullerton Healthcare,Income,,55481.0,157929.98,False
+2024-12-31,Funds Trf - FAST GEBFT24120382983571 3S FHG-PWRHB OTHR 3S FHG-PWRHB,3s Fhg-Pwrhb,Financial,101884.48,,56045.5,False
+2024-12-31,SVC Chg GEBFT24120382983571 3S FHG-PWRHB OTHR 3S FHG-PWRHB,3s Fhg-Pwrhb,Financial,0.5,,56045.0,False
+2024-12-31,Funds Trf - FAST GEBFT24120382985018 3S FHG-PWRHB OTHR 3S FHG-PWRHB,3s Fhg-Pwrhb,Financial,55481.0,,564.0,False
+2024-12-31,SVC Chg GEBFT24120382985018 3S FHG-PWRHB OTHR 3S FHG-PWRHB,3s Fhg-Pwrhb,Financial,0.5,,563.5,False
+2025-01-07,Misc Credit PMRBUNDFR/1224 PMRSG31122024051183 FAST Transaction Rebate,Fast Transaction Rebate,Financial,,0.5,564.0,False
+2025-01-17,Inward CR - GIRO SUPP SupplierPymt DRSTRYTHALLHOYDAVIES 25000020,Supp Supplierpymt Drstrythallhoydavies,Income,,1438.8,2002.8,False
+2025-01-20,Funds Trf - FAST GEBFT25010389276415 3SPOTS unfactore OTHR 3SPOTS unfactored cust payrnetn,3spots Unfactore,Financial,1438.8,,564.0,False
+2025-01-20,SVC Chg GEBFT25010389276415 3SPOTS unfactore OTHR 3SPOTS unfactored cust paymetn,3spots Unfactore,Financial,0.5,,563.5,False
+2025-01-20,Misc Debit PMRACCASC/0125 PMRSG18012025036724 Account Annual Service Fee,Account Annual Service Fee,Financial,35.0,,528.5,False
+2025-01-31,Service Charge,Service Charge,Financial,15.0,,513.5,False
+2025-02-04,Inward CR - GIRO IVPT Invoice Payment FULLERTON HEALTHCARE 00001,Fullerton Healthcare,Income,,104307.55,104821.05,False
+2025-02-05,Funds Trf - FAST GEBFT25020393974360 3s-fhg-pwrhb OTHR 3s-fhg-pwrhb,3s-Fhg-Pwrhb,Financial,104307.55,,513.5,False
+2025-02-05,SVC Chg GEBFT25020393974360 3s-fhg-pwrhb OTHR 3s-fhg-pwrhb,3s-Fhg-Pwrhb,Financial,0.5,,513.0,False
+2025-02-06,Misc Credit PMRBUNDFR/0125 PMRSG31012025164356 FAST Transaction Rebate,Fast Transaction Rebate,Financial,,1.5,514.5,False
+2025-02-28,Service Charge,Service Charge,Financial,15.0,,499.5,False
